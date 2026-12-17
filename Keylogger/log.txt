@@ -1,0 +1,5 @@
+[Key.up] 
+[Key.right] [Key.left] [Key.down] [Key.up] caksg    teste.txt
+wdwdwd      
+ [ESC] [Key.down]  [Key.right] erçligpeguipeghuiperg [ESC]  xd are  drez
+
